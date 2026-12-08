@@ -1,0 +1,101 @@
+=== Overall ===
+ Wave                   2014 (IFLS-5) 2007 (IFLS-4)
+n                               5980          7261
+Households                      3655          3370
+Cases                            904           908
+Prevalence (%)             15.117057     12.505165
+AUC                         0.677304      0.660289
+O/E                         1.001135       0.99941
+Calibration intercept       0.001421     -0.000703
+Calibration slope           1.006708      1.016144
+Flagged (%)                36.755853     23.164853
+Sensitivity (%)            59.513274      42.84141
+Tests avoided per 1000    632.441472    768.351467
+AUC 95% CI               0.658–0.697   0.640–0.680
+
+=== FNR by group (side by side) ===
+ Wave                            2007 (IFLS-4)  2014 (IFLS-5)
+Attribute   Group                                           
+Age group   15–39                        70.1           45.8
+            40–59                        41.4           29.4
+            ≥60                          55.7           44.9
+Expenditure Middle 20%                   58.1           38.6
+            Poorest 40%                  69.8           49.9
+            Richest 40%                  47.0           32.5
+Region      Bali–Nusa Tenggara           60.4           43.9
+            Java                         55.0           40.6
+            Kalimantan                   64.0           55.3
+            Sulawesi                     65.0           40.9
+            Sumatra                      57.1           34.8
+Residence   Rural                        74.0           56.4
+            Urban                        46.2           32.0
+Sex         Female                       49.7           27.5
+            Male                         67.6           65.0
+
+=== FNR gaps ===
+          Wave   Attribute                 Comparison  FNR gap (pp)         95% CI  p (bootstrap)
+2014 (IFLS-5)         Sex             Male vs Female        37.511   30.9 to 44.1          0.000
+2014 (IFLS-5)   Age group             40–59 vs 15–39       -16.342  -23.1 to -9.4          0.000
+2014 (IFLS-5)   Age group               ≥60 vs 15–39        -0.877    -8.9 to 8.0          0.892
+2014 (IFLS-5)   Residence             Rural vs Urban        24.336   17.7 to 31.0          0.000
+2014 (IFLS-5) Expenditure  Middle 20% vs Richest 40%         6.067   -3.2 to 15.3          0.232
+2014 (IFLS-5) Expenditure Poorest 40% vs Richest 40%        17.337    9.9 to 24.5          0.000
+2014 (IFLS-5)      Region            Sumatra vs Java        -5.854   -14.5 to 1.5          0.128
+2014 (IFLS-5)      Region Bali–Nusa Tenggara vs Java         3.289   -6.9 to 15.7          0.576
+2014 (IFLS-5)      Region         Kalimantan vs Java        14.706   -1.5 to 30.2          0.092
+2014 (IFLS-5)      Region           Sulawesi vs Java         0.296  -12.4 to 12.9          0.936
+2007 (IFLS-4)         Sex             Male vs Female        17.922   11.7 to 23.6          0.000
+2007 (IFLS-4)   Age group               ≥60 vs 15–39       -14.336  -22.3 to -6.9          0.000
+2007 (IFLS-4)   Age group             40–59 vs 15–39       -28.603 -35.2 to -21.9          0.000
+2007 (IFLS-4)   Residence             Rural vs Urban        27.841   20.8 to 34.2          0.000
+2007 (IFLS-4) Expenditure Poorest 40% vs Richest 40%        22.853   16.5 to 30.0          0.000
+2007 (IFLS-4) Expenditure  Middle 20% vs Richest 40%        11.142    1.7 to 20.2          0.004
+2007 (IFLS-4)      Region            Sumatra vs Java         2.029   -7.1 to 11.5          0.668
+2007 (IFLS-4)      Region Bali–Nusa Tenggara vs Java         5.401   -6.5 to 16.4          0.336
+2007 (IFLS-4)      Region         Kalimantan vs Java         8.961   -7.0 to 22.9          0.232
+2007 (IFLS-4)      Region           Sulawesi vs Java         9.961   -3.2 to 22.7          0.132
+
+=== Mechanism ===
+          Wave Attribute  Group  Cases  Mean BMI in cases  Cases with BMI <23 (%)  Mean predicted risk in cases
+2014 (IFLS-5)       Sex   Male    314              23.51                   50.96                          0.15
+2014 (IFLS-5)       Sex Female    590              26.27                   28.64                          0.23
+2014 (IFLS-5) Residence  Rural    314              24.33                   43.31                          0.16
+2014 (IFLS-5) Residence  Urban    590              25.83                   32.71                          0.22
+2014 (IFLS-5) Age group  40–59    282              26.18                   28.01                          0.23
+2014 (IFLS-5) Age group  15–39    426              25.65                   35.45                          0.19
+2014 (IFLS-5) Age group    ≥60    196              23.31                   50.51                          0.19
+2007 (IFLS-4)       Sex   Male    377              22.53                   58.36                          0.14
+2007 (IFLS-4)       Sex Female    531              25.41                   34.65                          0.18
+2007 (IFLS-4) Residence  Rural    358              22.94                   53.91                          0.13
+2007 (IFLS-4) Residence  Urban    550              25.05                   38.36                          0.18
+2007 (IFLS-4) Age group    ≥60    210              22.14                   60.95                          0.16
+2007 (IFLS-4) Age group  40–59    304              25.69                   27.96                          0.19
+2007 (IFLS-4) Age group  15–39    394              24.18                   48.48                          0.14
+
+=== BMI x male interaction ===
+          Wave  Std coef BMI  Std coef BMI x male
+2014 (IFLS-5)         0.602               -0.191
+2007 (IFLS-4)         0.506               -0.190
+
+=== Mitigation E1 ===
+ Wave                   2014 (IFLS-5)  2007 (IFLS-4)
+FNR men, national (%)          64.97          67.64
+FNR women (%)                  27.46          49.72
+Gap national (pp)              37.51          17.92
+FNR men, E1 (%)                34.39          35.01
+Gap E1 (pp)                     6.94         -14.70
+Extra tests per 1000          138.13         146.81
+Extra cases per 1000           16.05          16.94
+Tests per extra case            8.60           8.67
+
+=== Within-person change ===
+ Persons in both waves                          4410.0
+Share of 2014 sample also in 2007 (%)            73.7
+Changed BMI category (%)                         27.6
+Mean BMI change (kg/m2)                           1.1
+Changed urban/rural (%)                          13.4
+Changed current-smoking status (%)                8.2
+Changed self-rated health poor/good (%)          24.9
+Changed CRP status (%)                           18.2
+CRP high in 2014 among CRP high in 2007 (%)      36.5
+saved out2w
