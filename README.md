@@ -43,8 +43,8 @@ Steps (after building `data/crp_ifls5_model.csv` as above):
 
 ```bash
 python src/build07.py data/raw07 data/raw07/crp4_public_use_v2017.dta data/crp_ifls4_model.csv      # IFLS-4 analytic sample (n = 7,261)
-python src/audit_two_waves.py data/crp_ifls5_model.csv data/crp_ifls4_model.csv results/two_waves     # audit at threshold 0.155
-THR=0.125 python src/audit_two_waves.py data/crp_ifls5_model.csv data/crp_ifls4_model.csv results/two_waves_thr0125
+python src/audit_two_waves.py data/crp_ifls5_model.csv data/crp_ifls4_model.csv results/two_waves     # audit at threshold 0.155 (archived as results/audit_2007_vs_2014_thr0155.xlsx)
+THR=0.125 python src/audit_two_waves.py data/crp_ifls5_model.csv data/crp_ifls4_model.csv results/two_waves_thr0125   # archived as results/audit_2007_vs_2014_thr0125.xlsx
 python src/extra_stats.py data/crp_ifls5_model.csv data/crp_ifls4_model.csv                            # BMI x male interaction, bootstrap CIs
 python src/wave_diff.py data/crp_ifls5_model.csv data/crp_ifls4_model.csv                              # between-wave differences in gaps
 ```
@@ -56,7 +56,7 @@ python src/wave_diff.py data/crp_ifls5_model.csv data/crp_ifls4_model.csv       
 | `src/extra_stats.py` | Standardised BMI × male interaction with household bootstrap CIs |
 | `src/wave_diff.py` | Between-wave differences in the sex, residence and expenditure gaps |
 | `src/make_supp.py` | Builds Supporting Information Tables S1–S8 |
-| `results/two_waves/`, `results/two_waves_thr0125/` | Aggregated results and figure (no individual-level data) |
+| `results/audit_2007_vs_2014_thr0155.xlsx`, `results/audit_2007_vs_2014_thr0125.xlsx`, `results/fig_fnr_2007_vs_2014.png`, `results/log_thr0155.txt`, `results/log_thr0125.txt` | Aggregated two-wave results at thresholds 0.155 (main) and 0.125, figure and logs (no individual-level data) |
 
 ## Repository structure (version 1)
 
